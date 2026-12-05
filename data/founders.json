@@ -1,0 +1,2858 @@
+{
+  "version": 1,
+  "startups": [
+    {
+      "name": "Postman",
+      "website": "https://www.postman.com",
+      "domain": "postman.com",
+      "description": "API platform for developers to build, test and manage APIs.",
+      "industry": "Developer Tools / API Platform",
+      "stage": "Series D (Aug 2021, per Wikipedia)",
+      "headquarters": "San Francisco, United States",
+      "locations": [
+        "San Francisco",
+        "Bengaluru",
+        "Tokyo"
+      ],
+      "technologies": [
+        "APIs",
+        "API testing",
+        "Git-native workspaces",
+        "AI"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2012,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Postman_(software)",
+          "title": "Postman, Inc. - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Abhinav Asthana",
+          "designation": "Co-founder and CEO",
+          "bio": "Started Postman in 2012 as a side project while working at Yahoo Bangalore; Wikipedia says the three co-founders lead the company, with Abhinav as CEO.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Yahoo Bangalore (software engineer)"
+          ],
+          "education": [],
+          "skills": [
+            "API tooling"
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Postman_(software)",
+              "title": "Postman, Inc. - Wikipedia",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Ankit Sobti",
+          "designation": "Co-founder",
+          "bio": "Recruited by Asthana, a former colleague, to help create Postman, Inc.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Postman_(software)",
+              "title": "Postman, Inc. - Wikipedia",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Abhijit Kane",
+          "designation": "Co-founder",
+          "bio": "Recruited by Asthana, a former colleague, to help create Postman, Inc.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Postman_(software)",
+              "title": "Postman, Inc. - Wikipedia",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BrowserStack",
+      "website": "https://www.browserstack.com",
+      "domain": "browserstack.com",
+      "description": "Cloud platform giving access to real devices and browsers for software testing.",
+      "industry": "Developer Tools / Software Testing",
+      "stage": null,
+      "headquarters": "Mumbai, India",
+      "locations": [
+        "Mumbai"
+      ],
+      "technologies": [
+        "Cross-browser testing",
+        "Real device cloud"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2011,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BrowserStack",
+          "title": "en.wikipedia.org",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Ritesh Arora",
+          "designation": "Co-founder and CEO",
+          "bio": "Co-founded BrowserStack in 2011 with Nakul Aggarwal. IIT Bombay alumnus per Wikipedia.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [
+            "IIT Bombay"
+          ],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/BrowserStack",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Nakul Aggarwal",
+          "designation": "Co-founder and CTO",
+          "bio": "Co-founded BrowserStack in 2011. IIT Bombay alumnus per Wikipedia.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [
+            "IIT Bombay"
+          ],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/BrowserStack",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Appsmith",
+      "website": "https://www.appsmith.com",
+      "domain": "appsmith.com",
+      "description": "Open-source platform for building internal tools and custom software.",
+      "industry": "Developer Tools / Low-code",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Internal tools",
+        "Open source"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2019,
+      "sources": [
+        {
+          "url": "https://www.accel.com/news/supporting-engineers-app-development-our-investment-in-appsmith",
+          "title": "Our Investment in Appsmith",
+          "publisher": "Accel",
+          "source_type": "investor_site"
+        },
+        {
+          "url": "https://www.appsmith.com/about-us",
+          "title": "About Us - Appsmith",
+          "publisher": "About Us - Appsmith",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Abhishek Nayak",
+          "designation": "Co-founder",
+          "bio": "Founded Appsmith in 2019 with Arpit Mohan and Nikhil Nandagopal. Previously at Gharpay, a hyperlocal commerce startup. Worked on the idea as an Entrepreneur in Residence at Accel India.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Gharpay (previous startup)",
+            "Accel India (Entrepreneur in Residence)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.accel.com/news/supporting-engineers-app-development-our-investment-in-appsmith",
+              "title": "Our Investment in Appsmith",
+              "publisher": "Accel",
+              "source_type": "investor_site"
+            },
+            {
+              "url": "https://www.appsmith.com/about-us",
+              "title": "About Us - Appsmith",
+              "publisher": "About Us - Appsmith",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Arpit Mohan",
+          "designation": "Co-founder",
+          "bio": "Named by Accel as a co-founder of Appsmith (2019).",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.accel.com/news/supporting-engineers-app-development-our-investment-in-appsmith",
+              "title": "Our Investment in Appsmith",
+              "publisher": "Accel",
+              "source_type": "investor_site"
+            },
+            {
+              "url": "https://www.appsmith.com/about-us",
+              "title": "About Us - Appsmith",
+              "publisher": "About Us - Appsmith",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Nikhil Nandagopal",
+          "designation": "Co-founder",
+          "bio": "Named by Accel as a co-founder of Appsmith (2019).",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.accel.com/news/supporting-engineers-app-development-our-investment-in-appsmith",
+              "title": "Our Investment in Appsmith",
+              "publisher": "Accel",
+              "source_type": "investor_site"
+            },
+            {
+              "url": "https://www.appsmith.com/about-us",
+              "title": "About Us - Appsmith",
+              "publisher": "About Us - Appsmith",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SigNoz",
+      "website": "https://signoz.io",
+      "domain": "signoz.io",
+      "description": "Open-source, OpenTelemetry-native observability platform (logs, traces, metrics), positioned as an alternative to Datadog and New Relic.",
+      "industry": "Developer Infrastructure / Observability",
+      "stage": "Y Combinator W21; $6.5M round led by SignalFire (Sep 2023)",
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "OpenTelemetry",
+        "Observability",
+        "Open source"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://signoz.io/about-us/",
+          "title": "About us | SigNoz",
+          "publisher": "About us | SigNoz",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/signoz",
+          "title": "SigNoz | Y Combinator",
+          "publisher": "Y Combinator",
+          "source_type": "accelerator_portfolio"
+        },
+        {
+          "url": "https://www.signalfire.com/blog/signoz-pioneers-open-source-observability-with-65m-led-by-signalfire",
+          "title": "SigNoz pioneers open source observability with $6.5M",
+          "publisher": "SignalFire",
+          "source_type": "investor_site"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Pranay Prateek",
+          "designation": "Co-founder and CEO",
+          "bio": "Led product teams in startups and MNCs including Microsoft before moving into observability. IIT Madras alum per YC profile.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Microsoft"
+          ],
+          "education": [
+            "IIT Madras"
+          ],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://signoz.io/about-us/",
+              "title": "About us | SigNoz",
+              "publisher": "About us | SigNoz",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.ycombinator.com/companies/signoz",
+              "title": "SigNoz | Y Combinator",
+              "publisher": "Y Combinator",
+              "source_type": "accelerator_portfolio"
+            }
+          ]
+        },
+        {
+          "name": "Ankit Nayan",
+          "designation": "Co-founder and CTO",
+          "bio": "Engineer interested in microservices and distributed systems.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Distributed systems",
+            "Microservices"
+          ],
+          "sources": [
+            {
+              "url": "https://signoz.io/about-us/",
+              "title": "About us | SigNoz",
+              "publisher": "About us | SigNoz",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hasura",
+      "website": "https://hasura.io",
+      "domain": "hasura.io",
+      "description": "Open-source GraphQL engine that instantly sets up a realtime GraphQL backend over databases and services.",
+      "industry": "Developer Infrastructure / Data APIs",
+      "stage": null,
+      "headquarters": "Bengaluru, India (per 2016 founder post)",
+      "locations": [
+        "Bengaluru"
+      ],
+      "technologies": [
+        "GraphQL",
+        "Databases",
+        "Open source"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://hasura.io/blog/hasura-year-one-50def1cc7b73",
+          "title": "How and why we started Hasura",
+          "publisher": "hasura.io",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Tanmai Gopal",
+          "designation": "Co-founder",
+          "bio": "Master's in computer science; worked on computer vision and machine learning before building procrust.es, which evolved into Hasura.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [
+            "Master's degree in computer science (institution not stated in source)"
+          ],
+          "skills": [
+            "Computer vision",
+            "Machine learning",
+            "Databases"
+          ],
+          "sources": [
+            {
+              "url": "https://hasura.io/blog/hasura-year-one-50def1cc7b73",
+              "title": "How and why we started Hasura",
+              "publisher": "hasura.io",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Rajoshi Ghosh",
+          "designation": "Co-founder",
+          "bio": "Signs the Hasura origin post as co-founder.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://hasura.io/blog/hasura-year-one-50def1cc7b73",
+              "title": "How and why we started Hasura",
+              "publisher": "hasura.io",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TrueFoundry",
+      "website": "https://www.truefoundry.com",
+      "domain": "truefoundry.com",
+      "description": "ML and LLM deployment platform for engineering teams.",
+      "industry": "Developer Infrastructure / MLOps",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "MLOps",
+        "LLM deployment"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.truefoundry.com/about",
+          "title": "About Us | TrueFoundry",
+          "publisher": "truefoundry.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Nikunj Bajaj",
+          "designation": "Co-founder",
+          "bio": "Lead ML Engineer at Facebook before TrueFoundry, per company site.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Facebook (Lead ML Engineer)"
+          ],
+          "education": [],
+          "skills": [
+            "Machine learning"
+          ],
+          "sources": [
+            {
+              "url": "https://www.truefoundry.com/about",
+              "title": "About Us | TrueFoundry",
+              "publisher": "truefoundry.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Abhishek Choudhary",
+          "designation": "Co-founder and CTO",
+          "bio": "Senior Staff Software Engineer in infrastructure at Meta before founding, per company site.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Meta (Senior Staff Software Engineer, infrastructure)"
+          ],
+          "education": [],
+          "skills": [
+            "Infrastructure"
+          ],
+          "sources": [
+            {
+              "url": "https://www.truefoundry.com/about",
+              "title": "About Us | TrueFoundry",
+              "publisher": "truefoundry.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Anuraag Gutgutia",
+          "designation": "Co-founder and COO",
+          "bio": "Vice President of Portfolio Management at WorldQuant, per company site.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "WorldQuant (VP Portfolio Management)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.truefoundry.com/about",
+              "title": "About Us | TrueFoundry",
+              "publisher": "truefoundry.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Portkey",
+      "website": "https://portkey.ai",
+      "domain": "portkey.ai",
+      "description": "AI gateway for managing LLM requests.",
+      "industry": "Developer Infrastructure / AI Gateway",
+      "stage": null,
+      "headquarters": "San Francisco, United States (engineering in India)",
+      "locations": [
+        "San Francisco"
+      ],
+      "technologies": [
+        "AI gateway",
+        "LLMs"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2023,
+      "sources": [
+        {
+          "url": "https://portkey.ai/portkey-ai-info-page",
+          "title": "Official information about Portkey",
+          "publisher": "portkey.ai",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Ayush Garg",
+          "designation": "Co-founder",
+          "bio": "Listed as a Portkey founder on the company's official info page.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://portkey.ai/portkey-ai-info-page",
+              "title": "Official information about Portkey",
+              "publisher": "portkey.ai",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Rohit Agarwal",
+          "designation": "Co-founder",
+          "bio": "Listed as a Portkey founder on the company's official info page.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://portkey.ai/portkey-ai-info-page",
+              "title": "Official information about Portkey",
+              "publisher": "portkey.ai",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hoppscotch",
+      "website": "https://hoppscotch.io",
+      "domain": "hoppscotch.io",
+      "description": "Open-source API development ecosystem.",
+      "industry": "Developer Tools / API Platform",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "APIs",
+        "Open source"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://liyasthomas.com/",
+          "title": "Liyas Thomas",
+          "publisher": "liyasthomas.com",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://github.com/readme/stories/liyas-thomas",
+          "title": "Liyas Thomas - GitHub README",
+          "publisher": "GitHub",
+          "source_type": "other"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Liyas Thomas",
+          "designation": "Founder and CEO",
+          "bio": "Open source developer from Kerala, India. Created Hoppscotch after finding API testing tedious in his first job. Recipient of a GitHub Open Source Grant (2021).",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": "Kerala, India",
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://liyasthomas.com/",
+              "title": "Liyas Thomas",
+              "publisher": "liyasthomas.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://github.com/readme/stories/liyas-thomas",
+              "title": "Liyas Thomas - GitHub README",
+              "publisher": "GitHub",
+              "source_type": "other"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sarvam AI",
+      "website": "https://www.sarvam.ai",
+      "domain": "sarvam.ai",
+      "description": "Builds large language models, speech and vision-language models focused on Indian languages.",
+      "industry": "AI/ML",
+      "stage": "Seed and Series A, about US$41M (Dec 2023)",
+      "headquarters": "Bengaluru, India",
+      "locations": [
+        "Bengaluru"
+      ],
+      "technologies": [
+        "LLMs",
+        "Speech recognition",
+        "Vision-language models"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2023,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+          "title": "en.wikipedia.org",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Vivek Raghavan",
+          "designation": "Co-founder",
+          "bio": "Previously associated with AI4Bharat at IIT Madras.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "AI4Bharat, IIT Madras"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Pratyush Kumar",
+          "designation": "Co-founder",
+          "bio": "Previously associated with AI4Bharat at IIT Madras.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "AI4Bharat, IIT Madras"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Composio",
+      "website": "https://composio.dev",
+      "domain": "composio.dev",
+      "description": "Developer-first integration platform that connects AI agents and LLMs to hundreds of tools.",
+      "industry": "AI/ML / Agent Infrastructure",
+      "stage": "Series A, US$25M led by Lightspeed (Jul 2025)",
+      "headquarters": "San Francisco, United States and Bengaluru, India",
+      "locations": [
+        "San Francisco",
+        "Bengaluru"
+      ],
+      "technologies": [
+        "AI agents",
+        "Integrations",
+        "LLM tool use"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2023,
+      "sources": [
+        {
+          "url": "https://www.forbesindia.com/article/ai-special-2025/soham-ganatra-and-karan-vaidyas-composio-enabling-ai-systems-to-talk-to-each-other-and-the-real-world/96246/1",
+          "title": "Soham Ganatra and Karan Vaidya's Composio",
+          "publisher": "Forbes India",
+          "source_type": "news"
+        },
+        {
+          "url": "https://lsip.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+          "title": "Investing in Composio",
+          "publisher": "Lightspeed",
+          "source_type": "investor_site"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Soham Ganatra",
+          "designation": "Co-founder",
+          "bio": "IIT Bombay engineering graduate; Lightspeed describes him as a founding engineer and technical product manager. Both founders had earlier roles at companies like Nirvana and Rubrik.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [
+            "IIT Bombay"
+          ],
+          "skills": [
+            "Integrations",
+            "Product"
+          ],
+          "sources": [
+            {
+              "url": "https://www.forbesindia.com/article/ai-special-2025/soham-ganatra-and-karan-vaidyas-composio-enabling-ai-systems-to-talk-to-each-other-and-the-real-world/96246/1",
+              "title": "Soham Ganatra and Karan Vaidya's Composio",
+              "publisher": "Forbes India",
+              "source_type": "news"
+            },
+            {
+              "url": "https://lsip.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+              "title": "Investing in Composio",
+              "publisher": "Lightspeed",
+              "source_type": "investor_site"
+            }
+          ]
+        },
+        {
+          "name": "Karan Vaidya",
+          "designation": "Co-founder",
+          "bio": "IIT Bombay engineering graduate and software engineer who is active in the developer community. Both founders had earlier roles at companies like Nirvana and Rubrik.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [
+            "IIT Bombay"
+          ],
+          "skills": [
+            "Software engineering"
+          ],
+          "sources": [
+            {
+              "url": "https://www.forbesindia.com/article/ai-special-2025/soham-ganatra-and-karan-vaidyas-composio-enabling-ai-systems-to-talk-to-each-other-and-the-real-world/96246/1",
+              "title": "Soham Ganatra and Karan Vaidya's Composio",
+              "publisher": "Forbes India",
+              "source_type": "news"
+            },
+            {
+              "url": "https://lsip.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+              "title": "Investing in Composio",
+              "publisher": "Lightspeed",
+              "source_type": "investor_site"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Smallest.ai",
+      "website": "https://smallest.ai",
+      "domain": "smallest.ai",
+      "description": "Builds small, fast multi-modal AI models, including text-to-speech and voice AI.",
+      "industry": "AI/ML / Voice AI",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Text-to-speech",
+        "Voice AI"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://smallest.ai/presskit",
+          "title": "Smallest.ai Press Kit",
+          "publisher": "smallest.ai",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://www.3one4capital.com/portfolio-companies/smallest-ai",
+          "title": "Smallest.ai - 3one4 Capital",
+          "publisher": "3one4 Capital",
+          "source_type": "investor_site"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Sudarshan Kamath",
+          "designation": "Co-founder",
+          "bio": "Worked with Akshat Mandloi on Bosch's autonomous vehicles team before founding Smallest.ai.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Bosch (autonomous vehicles team)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://smallest.ai/presskit",
+              "title": "Smallest.ai Press Kit",
+              "publisher": "smallest.ai",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.3one4capital.com/portfolio-companies/smallest-ai",
+              "title": "Smallest.ai - 3one4 Capital",
+              "publisher": "3one4 Capital",
+              "source_type": "investor_site"
+            }
+          ]
+        },
+        {
+          "name": "Akshat Mandloi",
+          "designation": "Co-founder",
+          "bio": "Worked with Sudarshan Kamath on Bosch's autonomous vehicles team before founding Smallest.ai.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Bosch (autonomous vehicles team)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://smallest.ai/presskit",
+              "title": "Smallest.ai Press Kit",
+              "publisher": "smallest.ai",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.3one4capital.com/portfolio-companies/smallest-ai",
+              "title": "Smallest.ai - 3one4 Capital",
+              "publisher": "3one4 Capital",
+              "source_type": "investor_site"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bolna AI",
+      "website": "https://bolna.ai",
+      "domain": "bolna.ai",
+      "description": "Voice AI orchestration platform for Indian enterprises to automate calls.",
+      "industry": "AI/ML / Voice AI",
+      "stage": "Y Combinator Fall 2025",
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Voice AI",
+        "Call automation"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/bolna-ai",
+          "title": "Bolna AI | Y Combinator",
+          "publisher": "Y Combinator",
+          "source_type": "accelerator_portfolio"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Maitreya Wagh",
+          "designation": "Founder and CEO",
+          "bio": "Describes himself as an engineer turned consultant turned AI founder.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.ycombinator.com/companies/bolna-ai",
+              "title": "Bolna AI | Y Combinator",
+              "publisher": "Y Combinator",
+              "source_type": "accelerator_portfolio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yellow.ai",
+      "website": "https://yellow.ai",
+      "domain": "yellow.ai",
+      "description": "Conversational AI platform automating customer service and employee experience across chat and voice.",
+      "industry": "AI/ML / Conversational AI",
+      "stage": "Series A $4M (Jun 2019); later rounds not verified here",
+      "headquarters": "San Mateo, United States",
+      "locations": [
+        "San Mateo",
+        "Bengaluru"
+      ],
+      "technologies": [
+        "Conversational AI",
+        "Voice",
+        "Chat"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2016,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yellow.ai",
+          "title": "en.wikipedia.org",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Raghu Ravinutala",
+          "designation": "Co-founder and CEO",
+          "bio": "Left his full-time job with Jaya Kishore Reddy Gollareddy to start Yellow.ai.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yellow.ai",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Jaya Kishore Reddy Gollareddy",
+          "designation": "Co-founder",
+          "bio": "Left his full-time job to start Yellow.ai.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yellow.ai",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Rashid Khan",
+          "designation": "Co-founder",
+          "bio": "Met the other founders at a college hackathon. Named to Forbes India and Forbes Asia 30 Under 30 (2022).",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yellow.ai",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Haptik",
+      "website": "https://haptik.ai",
+      "domain": "haptik.ai",
+      "description": "Enterprise conversational AI platform.",
+      "industry": "AI/ML / Conversational AI",
+      "stage": "Acquired by Reliance Industries (2019)",
+      "headquarters": "Mumbai, India",
+      "locations": [
+        "Mumbai"
+      ],
+      "technologies": [
+        "Conversational AI",
+        "Chatbots"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2013,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Haptik",
+          "title": "en.wikipedia.org",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Aakrit Vaish",
+          "designation": "Co-founder and CEO",
+          "bio": "Co-founded Haptik in August 2013.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Haptik",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Swapan Rajdev",
+          "designation": "Co-founder and CTO",
+          "bio": "Co-founded Haptik in August 2013.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Haptik",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Uniphore",
+      "website": "https://www.uniphore.com",
+      "domain": "uniphore.com",
+      "description": "Conversational and business AI software, started in speech technology for emerging markets.",
+      "industry": "AI/ML / Enterprise AI",
+      "stage": null,
+      "headquarters": "Palo Alto, United States",
+      "locations": [
+        "Palo Alto"
+      ],
+      "technologies": [
+        "Speech technology",
+        "AI"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2008,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uniphore",
+          "title": "en.wikipedia.org",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Umesh Sachdev",
+          "designation": "Co-founder and CEO",
+          "bio": "Co-founded Uniphore in 2008; the company was incubated at IIT Madras.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uniphore",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Ravi Saraogi",
+          "designation": "Co-founder, President APAC",
+          "bio": "Co-founded Uniphore in 2008; the company was incubated at IIT Madras.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uniphore",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Observe.AI",
+      "website": "https://www.observe.ai",
+      "domain": "observe.ai",
+      "description": "Voice AI platform for contact centers.",
+      "industry": "AI/ML / Contact Center AI",
+      "stage": "Series A $8M led by Nexus Venture Partners (Aug 2018)",
+      "headquarters": "India and United States",
+      "locations": [
+        "India",
+        "United States"
+      ],
+      "technologies": [
+        "Voice AI",
+        "Speech analytics"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2017,
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2018/08/13/observe-ai-raises-8m/",
+          "title": "Observe.AI raises $8M",
+          "publisher": "TechCrunch",
+          "source_type": "news"
+        },
+        {
+          "url": "https://www.nexusvp.com/companies/observe-ai",
+          "title": "Observe.AI - Nexus Venture Partners",
+          "publisher": "Nexus Venture Partners",
+          "source_type": "investor_site"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Swapnil Jain",
+          "designation": "Co-founder and CEO",
+          "bio": "Founded Observe.AI in 2017 to improve call centers.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2018/08/13/observe-ai-raises-8m/",
+              "title": "Observe.AI raises $8M",
+              "publisher": "TechCrunch",
+              "source_type": "news"
+            },
+            {
+              "url": "https://www.nexusvp.com/companies/observe-ai",
+              "title": "Observe.AI - Nexus Venture Partners",
+              "publisher": "Nexus Venture Partners",
+              "source_type": "investor_site"
+            }
+          ]
+        },
+        {
+          "name": "Akash Singh",
+          "designation": "Co-founder (CTO per 2018 TechCrunch)",
+          "bio": "Founded Observe.AI in 2017.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2018/08/13/observe-ai-raises-8m/",
+              "title": "Observe.AI raises $8M",
+              "publisher": "TechCrunch",
+              "source_type": "news"
+            },
+            {
+              "url": "https://www.nexusvp.com/companies/observe-ai",
+              "title": "Observe.AI - Nexus Venture Partners",
+              "publisher": "Nexus Venture Partners",
+              "source_type": "investor_site"
+            }
+          ]
+        },
+        {
+          "name": "Sharath Keshava Narayana",
+          "designation": "Co-founder (CRO per 2018 TechCrunch)",
+          "bio": "Founded Observe.AI in 2017.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2018/08/13/observe-ai-raises-8m/",
+              "title": "Observe.AI raises $8M",
+              "publisher": "TechCrunch",
+              "source_type": "news"
+            },
+            {
+              "url": "https://www.nexusvp.com/companies/observe-ai",
+              "title": "Observe.AI - Nexus Venture Partners",
+              "publisher": "Nexus Venture Partners",
+              "source_type": "investor_site"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Atlan",
+      "website": "https://atlan.com",
+      "domain": "atlan.com",
+      "description": "Data collaboration and governance platform for data teams, now positioned as a context layer for AI.",
+      "industry": "Data Engineering / Data Governance",
+      "stage": "Series C (per WaterBridge Ventures)",
+      "headquarters": "Singapore (founded there in 2019, per Peak XV)",
+      "locations": [],
+      "technologies": [
+        "Data catalog",
+        "Metadata",
+        "AI"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2019,
+      "sources": [
+        {
+          "url": "https://atlan.com/authors/prukalpa-sankar/",
+          "title": "Prukalpa Sankar - Atlan",
+          "publisher": "atlan.com",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://surge.peakxv.com/companies/atlan",
+          "title": "Atlan - Surge by Peak XV",
+          "publisher": "Surge by Peak XV",
+          "source_type": "investor_site"
+        },
+        {
+          "url": "https://waterbridge.vc/case-studies/atlan/",
+          "title": "Atlan - WaterBridge Ventures",
+          "publisher": "WaterBridge Ventures",
+          "source_type": "investor_site"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Prukalpa Sankar",
+          "designation": "Co-founder and Co-CEO",
+          "bio": "Previously co-founded SocialCops in 2012 with Varun Banka.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "SocialCops (co-founder)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://atlan.com/authors/prukalpa-sankar/",
+              "title": "Prukalpa Sankar - Atlan",
+              "publisher": "atlan.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://surge.peakxv.com/companies/atlan",
+              "title": "Atlan - Surge by Peak XV",
+              "publisher": "Surge by Peak XV",
+              "source_type": "investor_site"
+            }
+          ]
+        },
+        {
+          "name": "Varun Banka",
+          "designation": "Co-founder",
+          "bio": "Co-founded SocialCops with Prukalpa Sankar, then Atlan in 2019.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "SocialCops (co-founder)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://surge.peakxv.com/companies/atlan",
+              "title": "Atlan - Surge by Peak XV",
+              "publisher": "Surge by Peak XV",
+              "source_type": "investor_site"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Razorpay",
+      "website": "https://razorpay.com",
+      "domain": "razorpay.com",
+      "description": "Payments and financial services platform for Indian businesses.",
+      "industry": "Fintech Infrastructure",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Payment gateway",
+        "Payments"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2014,
+      "sources": [
+        {
+          "url": "https://research.contrary.com/report/razorpay",
+          "title": "Razorpay Business Breakdown",
+          "publisher": "research.contrary.com",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/razorpay",
+          "title": "Razorpay | Y Combinator",
+          "publisher": "Y Combinator",
+          "source_type": "accelerator_portfolio"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Harshil Mathur",
+          "designation": "Co-founder and CEO",
+          "bio": "Met Shashank Kumar at IIT Roorkee and was a member of SDSLabs, the university innovation lab.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [
+            "IIT Roorkee"
+          ],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://research.contrary.com/report/razorpay",
+              "title": "Razorpay Business Breakdown",
+              "publisher": "research.contrary.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.ycombinator.com/companies/razorpay",
+              "title": "Razorpay | Y Combinator",
+              "publisher": "Y Combinator",
+              "source_type": "accelerator_portfolio"
+            }
+          ]
+        },
+        {
+          "name": "Shashank Kumar",
+          "designation": "Co-founder and Managing Director",
+          "bio": "Former CTO; became Managing Director in June 2022. Was vice president of SDSLabs at IIT Roorkee and did research at the University of Minnesota.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Razorpay (CTO until June 2022)"
+          ],
+          "education": [
+            "IIT Roorkee"
+          ],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://research.contrary.com/report/razorpay",
+              "title": "Razorpay Business Breakdown",
+              "publisher": "research.contrary.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.ycombinator.com/companies/razorpay",
+              "title": "Razorpay | Y Combinator",
+              "publisher": "Y Combinator",
+              "source_type": "accelerator_portfolio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Juspay",
+      "website": "https://juspay.io",
+      "domain": "juspay.io",
+      "description": "Payments infrastructure powering large merchants and UPI in India.",
+      "industry": "Fintech Infrastructure",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Payments",
+        "UPI",
+        "Open source"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2012,
+      "sources": [
+        {
+          "url": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf",
+          "title": "Juspay's contribution to the Indian payment ecosystem",
+          "publisher": "VEF",
+          "source_type": "investor_site"
+        },
+        {
+          "url": "https://thefintechtimes.com/behind-the-idea-juspay/",
+          "title": "Behind the Idea: Juspay",
+          "publisher": "The Fintech Times",
+          "source_type": "news"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Vimal Kumar",
+          "designation": "Founder and CEO",
+          "bio": "Early engineer on AWS and CIO at BankBazaar before founding Juspay.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Amazon Web Services (early engineer)",
+            "BankBazaar (CIO)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf",
+              "title": "Juspay's contribution to the Indian payment ecosystem",
+              "publisher": "VEF",
+              "source_type": "investor_site"
+            },
+            {
+              "url": "https://thefintechtimes.com/behind-the-idea-juspay/",
+              "title": "Behind the Idea: Juspay",
+              "publisher": "The Fintech Times",
+              "source_type": "news"
+            }
+          ]
+        },
+        {
+          "name": "Sheetal Lalwani",
+          "designation": "Co-founder and COO",
+          "bio": "Describes Juspay's origins and UPI work in a 2025 interview.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://vef.vc/wp-content/uploads/VEF-Juspay.pdf",
+              "title": "Juspay's contribution to the Indian payment ecosystem",
+              "publisher": "VEF",
+              "source_type": "investor_site"
+            },
+            {
+              "url": "https://thefintechtimes.com/behind-the-idea-juspay/",
+              "title": "Behind the Idea: Juspay",
+              "publisher": "The Fintech Times",
+              "source_type": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cashfree Payments",
+      "website": "https://www.cashfree.com",
+      "domain": "cashfree.com",
+      "description": "Payments and banking APIs for businesses in India.",
+      "industry": "Fintech Infrastructure",
+      "stage": "Y Combinator Summer 2017",
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Payments",
+        "Payouts"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.cashfree.com/about-us/",
+          "title": "About Cashfree Payments",
+          "publisher": "cashfree.com",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/cashfree-payments",
+          "title": "Cashfree Payments | Y Combinator",
+          "publisher": "Y Combinator",
+          "source_type": "accelerator_portfolio"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Akash Sinha",
+          "designation": "CEO and Co-founder",
+          "bio": "Listed as CEO and co-founder on Cashfree's leadership page.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.cashfree.com/about-us/",
+              "title": "About Cashfree Payments",
+              "publisher": "cashfree.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.ycombinator.com/companies/cashfree-payments",
+              "title": "Cashfree Payments | Y Combinator",
+              "publisher": "Y Combinator",
+              "source_type": "accelerator_portfolio"
+            }
+          ]
+        },
+        {
+          "name": "Reeju Datta",
+          "designation": "Co-founder",
+          "bio": "Listed as co-founder on Cashfree's leadership page.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.cashfree.com/about-us/",
+              "title": "About Cashfree Payments",
+              "publisher": "cashfree.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Setu",
+      "website": "https://setu.co",
+      "domain": "setu.co",
+      "description": "API infrastructure for payments, data, investments and lending in India.",
+      "industry": "Fintech Infrastructure",
+      "stage": "Acquired by Pine Labs (Jun 2022)",
+      "headquarters": "Bengaluru, India",
+      "locations": [
+        "Bengaluru"
+      ],
+      "technologies": [
+        "APIs",
+        "Account Aggregator",
+        "UPI",
+        "BBPS"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://entrackr.com/2022/06/pine-labs-acquire-api-infrastructure-startup-setu/",
+          "title": "Pine Labs acquires API infrastructure startup Setu",
+          "publisher": "Entrackr",
+          "source_type": "news"
+        },
+        {
+          "url": "https://www.pinelabs.com/media-analyst/pine-labs-acquires-leading-api-fintech-startup-setu",
+          "title": "Pine Labs acquires Setu",
+          "publisher": "Pine Labs",
+          "source_type": "press_release"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Sahil Kini",
+          "designation": "Co-founder",
+          "bio": "Member of India Stack for more than six years; earlier founded Magnet Works, an industrial IoT startup.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "India Stack",
+            "Magnet Works (founder)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://entrackr.com/2022/06/pine-labs-acquire-api-infrastructure-startup-setu/",
+              "title": "Pine Labs acquires API infrastructure startup Setu",
+              "publisher": "Entrackr",
+              "source_type": "news"
+            },
+            {
+              "url": "https://www.pinelabs.com/media-analyst/pine-labs-acquires-leading-api-fintech-startup-setu",
+              "title": "Pine Labs acquires Setu",
+              "publisher": "Pine Labs",
+              "source_type": "press_release"
+            }
+          ]
+        },
+        {
+          "name": "Nikhil Kumar",
+          "designation": "Co-founder",
+          "bio": "Member of India Stack for more than six years; earlier co-founded Voyce, later acquired by Exotel.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "India Stack",
+            "Voyce (co-founder)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://entrackr.com/2022/06/pine-labs-acquire-api-infrastructure-startup-setu/",
+              "title": "Pine Labs acquires API infrastructure startup Setu",
+              "publisher": "Entrackr",
+              "source_type": "news"
+            },
+            {
+              "url": "https://www.pinelabs.com/media-analyst/pine-labs-acquires-leading-api-fintech-startup-setu",
+              "title": "Pine Labs acquires Setu",
+              "publisher": "Pine Labs",
+              "source_type": "press_release"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Digio",
+      "website": "https://www.digio.in",
+      "domain": "digio.in",
+      "description": "KYC, eSign and recurring payments platform.",
+      "industry": "Fintech Infrastructure",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "eSign",
+        "KYC",
+        "Recurring payments"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2016,
+      "sources": [
+        {
+          "url": "https://www.digio.in/about-us/",
+          "title": "About Digio",
+          "publisher": "digio.in",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Abhinav Parashar",
+          "designation": "Co-founder and CEO",
+          "bio": "Ex-Flipkart, per Digio.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Flipkart"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.digio.in/about-us/",
+              "title": "About Digio",
+              "publisher": "digio.in",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Sanket Nayak",
+          "designation": "Co-founder",
+          "bio": "Ex-Twitter, per Digio.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Twitter"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.digio.in/about-us/",
+              "title": "About Digio",
+              "publisher": "digio.in",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Signzy",
+      "website": "https://www.signzy.com",
+      "domain": "signzy.com",
+      "description": "KYC, KYB and AML compliance platform.",
+      "industry": "Fintech Infrastructure / RegTech",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "KYC",
+        "AML"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.signzy.com/about-us",
+          "title": "About Signzy",
+          "publisher": "signzy.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Ankit Ratan",
+          "designation": "Co-founder and CEO",
+          "bio": "Came up with Signzy while working on a Coursera project.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.signzy.com/about-us",
+              "title": "About Signzy",
+              "publisher": "signzy.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Arpit Ratan",
+          "designation": "Co-founder and CBO",
+          "bio": "Brought legal expertise to the founding team.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.signzy.com/about-us",
+              "title": "About Signzy",
+              "publisher": "signzy.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Ankur Pandey",
+          "designation": "Co-founder and CTO",
+          "bio": "Brought technical expertise to the founding team.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Engineering"
+          ],
+          "sources": [
+            {
+              "url": "https://www.signzy.com/about-us",
+              "title": "About Signzy",
+              "publisher": "signzy.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chargebee",
+      "website": "https://www.chargebee.com",
+      "domain": "chargebee.com",
+      "description": "Subscription billing and revenue management platform.",
+      "industry": "SaaS / Fintech Infrastructure",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Billing",
+        "Subscriptions"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.chargebee.com/company/",
+          "title": "About Us - Chargebee",
+          "publisher": "chargebee.com",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://www.forbesindia.com/article/saas-rising/emerging-indian-saas-leaders-krish-subramanian-rajaraman-santhanam-sarvanan-kp-and-thiyagarajan-t/76253/1",
+          "title": "Emerging Indian SaaS Leaders",
+          "publisher": "Forbes India",
+          "source_type": "news"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Krish Subramanian",
+          "designation": "CEO and Co-founder",
+          "bio": "Two decades of technology experience, per Chargebee.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.chargebee.com/company/",
+              "title": "About Us - Chargebee",
+              "publisher": "chargebee.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Rajaraman Santhanam",
+          "designation": "CPO and Co-founder",
+          "bio": "Listed as CPO and co-founder on Chargebee's site (Forbes India 2022 listed COO).",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.chargebee.com/company/",
+              "title": "About Us - Chargebee",
+              "publisher": "chargebee.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.forbesindia.com/article/saas-rising/emerging-indian-saas-leaders-krish-subramanian-rajaraman-santhanam-sarvanan-kp-and-thiyagarajan-t/76253/1",
+              "title": "Emerging Indian SaaS Leaders",
+              "publisher": "Forbes India",
+              "source_type": "news"
+            }
+          ]
+        },
+        {
+          "name": "Saravanan KP",
+          "designation": "CTO and Co-founder",
+          "bio": "Listed as CTO and co-founder on Chargebee's site.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Engineering"
+          ],
+          "sources": [
+            {
+              "url": "https://www.chargebee.com/company/",
+              "title": "About Us - Chargebee",
+              "publisher": "chargebee.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.forbesindia.com/article/saas-rising/emerging-indian-saas-leaders-krish-subramanian-rajaraman-santhanam-sarvanan-kp-and-thiyagarajan-t/76253/1",
+              "title": "Emerging Indian SaaS Leaders",
+              "publisher": "Forbes India",
+              "source_type": "news"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rocketlane",
+      "website": "https://www.rocketlane.com",
+      "domain": "rocketlane.com",
+      "description": "Customer onboarding and post-sales project delivery platform for B2B companies.",
+      "industry": "SaaS / Enterprise Software",
+      "stage": "Series B US$24M (Jun 2024)",
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Customer onboarding",
+        "Project delivery",
+        "AI"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2020,
+      "sources": [
+        {
+          "url": "https://www.rocketlane.com/press/rocketlane-raises-24m-in-series-b-to-create-a-post-sales-crm-for-professional-services-teams",
+          "title": "Rocketlane raises $24M in Series B",
+          "publisher": "rocketlane.com",
+          "source_type": "official_website"
+        },
+        {
+          "url": "https://www.rocketlane.com/press/rocketlane-reinvents-customer-onboarding-for-b2b-companies-with-launch-of-its-platform-and-3m-seed-funding",
+          "title": "Rocketlane seed funding",
+          "publisher": "rocketlane.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Srikrishnan Ganesan",
+          "designation": "CEO and Co-founder",
+          "bio": "Second-time founder; earlier built FreshChat, acquired by Freshworks in 2015.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Freshchat (co-founder, acquired by Freshworks 2015)",
+            "Freshworks"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.rocketlane.com/press/rocketlane-raises-24m-in-series-b-to-create-a-post-sales-crm-for-professional-services-teams",
+              "title": "Rocketlane raises $24M in Series B",
+              "publisher": "rocketlane.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.rocketlane.com/press/rocketlane-reinvents-customer-onboarding-for-b2b-companies-with-launch-of-its-platform-and-3m-seed-funding",
+              "title": "Rocketlane seed funding",
+              "publisher": "rocketlane.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Vignesh Girishankar",
+          "designation": "Co-founder",
+          "bio": "Second-time founder; earlier built FreshChat, acquired by Freshworks in 2015.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Freshchat (co-founder)",
+            "Freshworks"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.rocketlane.com/press/rocketlane-raises-24m-in-series-b-to-create-a-post-sales-crm-for-professional-services-teams",
+              "title": "Rocketlane raises $24M in Series B",
+              "publisher": "rocketlane.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.rocketlane.com/press/rocketlane-reinvents-customer-onboarding-for-b2b-companies-with-launch-of-its-platform-and-3m-seed-funding",
+              "title": "Rocketlane seed funding",
+              "publisher": "rocketlane.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Deepak Bala",
+          "designation": "Co-founder",
+          "bio": "Second-time founder; earlier built FreshChat, acquired by Freshworks in 2015.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Freshchat (co-founder)",
+            "Freshworks"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.rocketlane.com/press/rocketlane-raises-24m-in-series-b-to-create-a-post-sales-crm-for-professional-services-teams",
+              "title": "Rocketlane raises $24M in Series B",
+              "publisher": "rocketlane.com",
+              "source_type": "official_website"
+            },
+            {
+              "url": "https://www.rocketlane.com/press/rocketlane-reinvents-customer-onboarding-for-b2b-companies-with-launch-of-its-platform-and-3m-seed-funding",
+              "title": "Rocketlane seed funding",
+              "publisher": "rocketlane.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Atomicwork",
+      "website": "https://www.atomicwork.com",
+      "domain": "atomicwork.com",
+      "description": "AI-native IT service management and employee service platform.",
+      "industry": "SaaS / Enterprise Software",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "ITSM",
+        "AI"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.atomicwork.com/company/about",
+          "title": "About Atomicwork",
+          "publisher": "atomicwork.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Vijay Rayapati",
+          "designation": "Co-founder and CEO",
+          "bio": "Previously VP and GM at Nutanix.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Nutanix (VP and GM)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.atomicwork.com/company/about",
+              "title": "About Atomicwork",
+              "publisher": "atomicwork.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Kiran Darisi",
+          "designation": "Co-founder and CTO",
+          "bio": "Previously on the founding team at Freshworks.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Freshworks (founding team)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.atomicwork.com/company/about",
+              "title": "About Atomicwork",
+              "publisher": "atomicwork.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Parsuram Vijayasankar",
+          "designation": "Co-founder, Product Design",
+          "bio": "Listed as co-founder for product design.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.atomicwork.com/company/about",
+              "title": "About Atomicwork",
+              "publisher": "atomicwork.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LambdaTest",
+      "website": "https://www.lambdatest.com",
+      "domain": "lambdatest.com",
+      "description": "Cloud testing platform for test execution and orchestration.",
+      "industry": "Developer Tools / Software Testing",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Cross-browser testing",
+        "Test orchestration"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://blume.vc/commentaries/lambdatests-phenomenal-journey-from-an-underdog-in-cross-browser-testing-to-aws-for-testers",
+          "title": "LambdaTest's journey - Blume",
+          "publisher": "Blume Ventures",
+          "source_type": "investor_site"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Asad Khan",
+          "designation": "Co-founder",
+          "bio": "Over 15 years in the testing ecosystem; scaled and exited a testing services company before LambdaTest.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Software testing"
+          ],
+          "sources": [
+            {
+              "url": "https://blume.vc/commentaries/lambdatests-phenomenal-journey-from-an-underdog-in-cross-browser-testing-to-aws-for-testers",
+              "title": "LambdaTest's journey - Blume",
+              "publisher": "Blume Ventures",
+              "source_type": "investor_site"
+            }
+          ]
+        },
+        {
+          "name": "Jay Singh",
+          "designation": "Co-founder",
+          "bio": "Named by Blume as co-founder of LambdaTest.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://blume.vc/commentaries/lambdatests-phenomenal-journey-from-an-underdog-in-cross-browser-testing-to-aws-for-testers",
+              "title": "LambdaTest's journey - Blume",
+              "publisher": "Blume Ventures",
+              "source_type": "investor_site"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zluri",
+      "website": "https://www.zluri.com",
+      "domain": "zluri.com",
+      "description": "SaaS management and identity governance platform.",
+      "industry": "SaaS / Security",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "SaaS management",
+        "Identity governance"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.zluri.com/our-story",
+          "title": "About Zluri",
+          "publisher": "zluri.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Ritish Reddy",
+          "designation": "Co-founder and CEO",
+          "bio": "Leads Zluri's identity governance platform vision.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.zluri.com/our-story",
+              "title": "About Zluri",
+              "publisher": "zluri.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Chaithanya Yambari",
+          "designation": "Co-founder",
+          "bio": "Listed on Zluri's founding team.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.zluri.com/our-story",
+              "title": "About Zluri",
+              "publisher": "zluri.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Sethu Meenakshisundaram",
+          "designation": "Co-founder",
+          "bio": "Listed on Zluri's founding team.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.zluri.com/our-story",
+              "title": "About Zluri",
+              "publisher": "zluri.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sprinto",
+      "website": "https://sprinto.com",
+      "domain": "sprinto.com",
+      "description": "Compliance automation platform.",
+      "industry": "Cybersecurity / Compliance",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Compliance automation"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://sprinto.com/about-us/",
+          "title": "About Sprinto",
+          "publisher": "sprinto.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Girish Redekar",
+          "designation": "Co-founder and CEO",
+          "bio": "Previously built RecruiterBox with Raghuveer Kancherla, where they dealt with security compliance.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "RecruiterBox (co-founder)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://sprinto.com/about-us/",
+              "title": "About Sprinto",
+              "publisher": "sprinto.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Raghuveer Kancherla",
+          "designation": "Co-founder and COO",
+          "bio": "Previously built RecruiterBox with Girish Redekar.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "RecruiterBox (co-founder)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://sprinto.com/about-us/",
+              "title": "About Sprinto",
+              "publisher": "sprinto.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scrut Automation",
+      "website": "https://www.scrut.io",
+      "domain": "scrut.io",
+      "description": "Security-first GRC and compliance platform.",
+      "industry": "Cybersecurity / Compliance",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "GRC",
+        "SOC 2 automation"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://www.scrut.io/company/about-us",
+          "title": "About Scrut",
+          "publisher": "scrut.io",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Aayush Ghosh Choudhury",
+          "designation": "Co-founder and CEO",
+          "bio": "Consulted at McKinsey, then built a procurement SaaS startup before Scrut.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "McKinsey",
+            "Procurement SaaS startup (name not stated)"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.scrut.io/company/about-us",
+              "title": "About Scrut",
+              "publisher": "scrut.io",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Jayesh Gadewar",
+          "designation": "Co-founder and CTO",
+          "bio": "Listed as co-founder and CTO.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Engineering"
+          ],
+          "sources": [
+            {
+              "url": "https://www.scrut.io/company/about-us",
+              "title": "About Scrut",
+              "publisher": "scrut.io",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Appknox",
+      "website": "https://www.appknox.com",
+      "domain": "appknox.com",
+      "description": "Mobile application security testing platform.",
+      "industry": "Cybersecurity / AppSec",
+      "stage": null,
+      "headquarters": "Bengaluru, India",
+      "locations": [
+        "Bengaluru"
+      ],
+      "technologies": [
+        "Mobile app security"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2014,
+      "sources": [
+        {
+          "url": "https://www.appknox.com/about-us",
+          "title": "About Appknox",
+          "publisher": "appknox.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Harshit Agarwal",
+          "designation": "Co-founder and CEO",
+          "bio": "Serial entrepreneur and alumnus of the Microsoft Venture Accelerator.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://www.appknox.com/about-us",
+              "title": "About Appknox",
+              "publisher": "appknox.com",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Subho Halder",
+          "designation": "Co-founder and CISO",
+          "bio": "Has been finding security issues in mobile apps since his teens.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Mobile security",
+            "Vulnerability research"
+          ],
+          "sources": [
+            {
+              "url": "https://www.appknox.com/about-us",
+              "title": "About Appknox",
+              "publisher": "appknox.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CloudSEK",
+      "website": "https://www.cloudsek.com",
+      "domain": "cloudsek.com",
+      "description": "AI-based external threat monitoring (XVigil).",
+      "industry": "Cybersecurity / Threat Intelligence",
+      "stage": "Seed from Meeran Foundation (2015)",
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "Threat intelligence",
+        "Machine learning"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2015,
+      "sources": [
+        {
+          "url": "https://www.cloudsek.com/company/about-us",
+          "title": "About CloudSEK",
+          "publisher": "cloudsek.com",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Rahul Sasi",
+          "designation": "Founder and CTO",
+          "bio": "Founded CloudSEK in September 2015 after seeing a gap in external cyber threat monitoring.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Cybersecurity"
+          ],
+          "sources": [
+            {
+              "url": "https://www.cloudsek.com/company/about-us",
+              "title": "About CloudSEK",
+              "publisher": "cloudsek.com",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gupshup",
+      "website": "https://www.gupshup.io",
+      "domain": "gupshup.io",
+      "description": "Conversational messaging platform (SMS, WhatsApp Business API, RCS, AI agents).",
+      "industry": "SaaS / Messaging",
+      "stage": "Not verified here",
+      "headquarters": "California, United States (Wikipedia gives both Cupertino and San Francisco)",
+      "locations": [
+        "California"
+      ],
+      "technologies": [
+        "Messaging APIs",
+        "Conversational AI"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2004,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gupshup",
+          "title": "en.wikipedia.org",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Beerud Sheth",
+          "designation": "Founder and CEO",
+          "bio": "Founded Gupshup in 2004 as an SMS network in India.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Gupshup",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Druva",
+      "website": "https://www.druva.com",
+      "domain": "druva.com",
+      "description": "Cloud data protection and backup.",
+      "industry": "Cloud / Data Protection",
+      "stage": null,
+      "headquarters": "Santa Clara, United States",
+      "locations": [
+        "Santa Clara",
+        "Pune"
+      ],
+      "technologies": [
+        "Cloud backup"
+      ],
+      "hiring_signals": [],
+      "founded_year": 2008,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Druva",
+          "title": "en.wikipedia.org",
+          "publisher": "Wikipedia",
+          "source_type": "wikipedia"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Jaspreet Singh",
+          "designation": "Founder and CEO",
+          "bio": "Met co-founders while working at Veritas Software.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Veritas Software"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Druva",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Milind Borate",
+          "designation": "Founder and CTO",
+          "bio": "Met co-founders while working at Veritas Software.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Veritas Software"
+          ],
+          "education": [],
+          "skills": [
+            "Engineering"
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Druva",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        },
+        {
+          "name": "Ramani Kothandaraman",
+          "designation": "Co-founder",
+          "bio": "Met co-founders while working at Veritas Software.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Veritas Software"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Druva",
+              "title": "en.wikipedia.org",
+              "publisher": "Wikipedia",
+              "source_type": "wikipedia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neysa",
+      "website": "https://neysa.ai",
+      "domain": "neysa.ai",
+      "description": "AI infrastructure platform for enterprises.",
+      "industry": "Cloud / AI Infrastructure",
+      "stage": null,
+      "headquarters": null,
+      "locations": [],
+      "technologies": [
+        "AI cloud",
+        "GPU infrastructure"
+      ],
+      "hiring_signals": [],
+      "founded_year": null,
+      "sources": [
+        {
+          "url": "https://neysa.ai/about-us/",
+          "title": "About Neysa",
+          "publisher": "neysa.ai",
+          "source_type": "official_website"
+        }
+      ],
+      "founders": [
+        {
+          "name": "Sharad Sanghi",
+          "designation": "Co-founder and CEO",
+          "bio": "Built India's first internet data center and scaled Netmagic into a large data infrastructure provider.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [
+            "Netmagic"
+          ],
+          "education": [],
+          "skills": [],
+          "sources": [
+            {
+              "url": "https://neysa.ai/about-us/",
+              "title": "About Neysa",
+              "publisher": "neysa.ai",
+              "source_type": "official_website"
+            }
+          ]
+        },
+        {
+          "name": "Anindya Das",
+          "designation": "Co-founder and CTO",
+          "bio": "Listed as co-founder and CTO.",
+          "linkedin_url": null,
+          "email": null,
+          "email_status": "unknown",
+          "location": null,
+          "experience": [],
+          "education": [],
+          "skills": [
+            "Engineering"
+          ],
+          "sources": [
+            {
+              "url": "https://neysa.ai/about-us/",
+              "title": "About Neysa",
+              "publisher": "neysa.ai",
+              "source_type": "official_website"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
