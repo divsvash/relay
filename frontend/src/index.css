@@ -1119,7 +1119,7 @@ textarea.input {
   color: var(--ink-muted);
 }
 
-.editor-body {
+textarea.input.editor-body {
   min-height: 340px;
   font-size: 15px;
   line-height: 1.65;
