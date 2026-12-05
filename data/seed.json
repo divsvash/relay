@@ -1,0 +1,175 @@
+{
+  "startups": [
+    {
+      "name": "PaySetu",
+      "domain": "paysetu.example",
+      "website": "https://paysetu.example",
+      "description": "PaySetu builds payment-reconciliation APIs that help Indian NBFCs match settlements automatically.",
+      "industry": "Fintech",
+      "stage": "seed",
+      "headquarters": "Bangalore",
+      "locations": ["Bangalore", "Remote"],
+      "technologies": ["TypeScript", "Node.js", "PostgreSQL", "Redis", "AWS"],
+      "hiring_signals": ["Sample signal: careers page lists a backend engineering opening (illustrative)"],
+      "size": "11-50",
+      "founded_year": 2023,
+      "sources": [
+        {
+          "url": "https://example.com/paysetu/profile",
+          "title": "PaySetu company profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "company_profile"
+        }
+      ]
+    },
+    {
+      "name": "MediScribe AI",
+      "domain": "mediscribe.example",
+      "website": "https://mediscribe.example",
+      "description": "MediScribe AI turns clinician-patient voice notes into structured EHR drafts for Indian hospital chains.",
+      "industry": "HealthTech",
+      "stage": "pre-seed",
+      "headquarters": "Hyderabad",
+      "locations": ["Hyderabad", "Remote"],
+      "technologies": ["Python", "React", "FastAPI", "PostgreSQL"],
+      "hiring_signals": [],
+      "size": "1-10",
+      "founded_year": 2024,
+      "sources": [
+        {
+          "url": "https://example.com/mediscribe/profile",
+          "title": "MediScribe AI company profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "company_profile"
+        }
+      ]
+    },
+    {
+      "name": "KisanChain",
+      "domain": "kisanchain.example",
+      "website": "https://kisanchain.example",
+      "description": "KisanChain provides a traceability platform for agricultural exporters, tracking produce from farm gate to port.",
+      "industry": "AgriTech",
+      "stage": "series-a",
+      "headquarters": "Pune",
+      "locations": ["Pune"],
+      "technologies": ["Java", "Spring Boot", "React", "MySQL", "Docker"],
+      "hiring_signals": [],
+      "size": "51-200",
+      "founded_year": 2020,
+      "sources": [
+        {
+          "url": "https://example.com/kisanchain/profile",
+          "title": "KisanChain company profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "company_profile"
+        }
+      ]
+    },
+    {
+      "name": "FleetIQ",
+      "domain": "fleetiq.example",
+      "website": "https://fleetiq.example",
+      "description": "FleetIQ is a fleet-telematics platform for logistics operators across India, focused on fuel and route optimisation.",
+      "industry": "SaaS",
+      "stage": "series-a",
+      "headquarters": "Delhi",
+      "locations": ["Delhi", "Bangalore"],
+      "technologies": ["Go", "TypeScript", "React", "Kafka", "Kubernetes"],
+      "hiring_signals": ["Sample signal: engineering blog post about scaling ingestion (illustrative)"],
+      "size": "51-200",
+      "founded_year": 2021,
+      "sources": [
+        {
+          "url": "https://example.com/fleetiq/profile",
+          "title": "FleetIQ company profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "company_profile"
+        }
+      ]
+    }
+  ],
+  "founders": [
+    {
+      "name": "Priya Nair",
+      "designation": "Co-founder & CTO",
+      "bio": "Former backend engineer who led payment infrastructure at a large Indian fintech before founding PaySetu.",
+      "linkedin_url": "https://www.linkedin.com/in/priya-nair-sample",
+      "email_status": "unknown",
+      "location": "Bangalore",
+      "experience": "8 years in payment systems, TypeScript and Node.js platform engineering.",
+      "education": "B.Tech, IIT Example (2015)",
+      "skills": ["TypeScript", "Node.js", "PostgreSQL", "System Design"],
+      "primary_startup_domain": "paysetu.example",
+      "sources": [
+        {
+          "url": "https://example.com/priya-nair/profile",
+          "title": "Priya Nair profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "founder_profile"
+        }
+      ]
+    },
+    {
+      "name": "Rohan Mehta",
+      "designation": "Founder & CEO",
+      "bio": "Clinician-turned-founder building voice AI for Indian hospitals; previously led ML at a healthtech startup.",
+      "linkedin_url": "https://www.linkedin.com/in/rohan-mehta-sample",
+      "email_status": "unknown",
+      "location": "Hyderabad",
+      "experience": "6 years in machine learning and clinical workflow software.",
+      "education": "MBBS; MS Machine Learning — Example University",
+      "skills": ["Machine Learning", "Python", "Healthcare"],
+      "primary_startup_domain": "mediscribe.example",
+      "sources": [
+        {
+          "url": "https://example.com/rohan-mehta/profile",
+          "title": "Rohan Mehta profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "founder_profile"
+        }
+      ]
+    },
+    {
+      "name": "Ananya Kulkarni",
+      "designation": "Co-founder & Head of Engineering",
+      "bio": "Built supply-chain systems for agri exporters; Java and distributed systems specialist.",
+      "linkedin_url": "https://www.linkedin.com/in/ananya-kulkarni-sample",
+      "email_status": "pattern_inferred",
+      "email": "ananya@kisanchain.example",
+      "location": "Pune",
+      "experience": "9 years in Java backend and Spring Boot platforms.",
+      "education": "M.Tech, Example Institute (2014)",
+      "skills": ["Java", "Spring Boot", "MySQL", "Distributed Systems"],
+      "primary_startup_domain": "kisanchain.example",
+      "sources": [
+        {
+          "url": "https://example.com/ananya-kulkarni/profile",
+          "title": "Ananya Kulkarni profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "founder_profile"
+        }
+      ]
+    },
+    {
+      "name": "Vikram Sethi",
+      "designation": "Founder",
+      "bio": "Ex-logistics platform engineer working on telematics data ingestion at Indian scale.",
+      "linkedin_url": "https://www.linkedin.com/in/vikram-sethi-sample",
+      "email_status": "unknown",
+      "location": "Delhi",
+      "experience": "7 years in Go services and streaming data systems.",
+      "education": "B.Tech, Example University (2016)",
+      "skills": ["Go", "Kafka", "Kubernetes", "TypeScript"],
+      "primary_startup_domain": "fleetiq.example",
+      "sources": [
+        {
+          "url": "https://example.com/vikram-sethi/profile",
+          "title": "Vikram Sethi profile (sample source)",
+          "publisher": "Sample source directory",
+          "source_type": "founder_profile"
+        }
+      ]
+    }
+  ]
+}
