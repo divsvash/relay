@@ -11,6 +11,14 @@ function printReport(report: ReturnType<typeof importData>): void {
   console.log(line('startups', report.startups));
   console.log(line('founders', report.founders));
   console.log(line('sources ', report.sources));
+  console.log(`unresolved_startup_references: ${report.unresolved_startup_references.length}`);
+  for (const ref of report.unresolved_startup_references) {
+    console.log(`  unresolved: founder "${ref.founder_identifier}" -> startup "${ref.startup_reference}"`);
+  }
+  console.log(`missing_founder_sources: ${report.missing_founder_sources.length}`);
+  for (const missing of report.missing_founder_sources) {
+    console.log(`  missing founder sources: ${missing.founder_name} (${missing.founder_id})`);
+  }
   for (const warning of report.warnings) console.log(`warning: ${warning}`);
   for (const error of report.errors) {
     console.log(`error: [${error.section}#${error.index}] ${error.identifier}: ${error.message}`);

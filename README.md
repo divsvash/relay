@@ -12,13 +12,14 @@ Full endpoint documentation: [`docs/API.md`](docs/API.md).
 npm install
 cp .env.example .env        # adjust as needed (Windows: copy .env.example .env)
 npm run db:migrate
-npm run db:seed             # illustrative sample startups/founders + sample profile
+npm run import:data -- path/to/instinct-dataset.json   # real research dataset (see below)
 npm run dev                 # http://localhost:3000  (GET /health to verify)
 ```
 
-Seeded data is **fictional sample data** (`data/seed.json`, sources on `example.com`)
-provided so the workflow can be explored immediately. Replace it with real, sourced
-records via the import pipeline below before any real use.
+> **Demonstration database:** populate it only via `import:data` with the real
+> Instinct dataset. `npm run db:seed` imports **fictional** sample data
+> (`data/seed.json`, sources on `example.com`) and must not be used for the
+> final demonstration database.
 
 ### Required commands
 
@@ -29,7 +30,7 @@ records via the import pipeline below before any real use.
 | `npm start` | Run the compiled build |
 | `npm run test` | Vitest suite (temporary SQLite databases) |
 | `npm run db:migrate` | Apply Drizzle migrations to `DATABASE_PATH` |
-| `npm run db:seed` | Import `data/seed.json` + sample profile (idempotent) |
+| `npm run db:seed` | Import fictional `data/seed.json` + sample profile (idempotent; **not** for the demo DB) |
 | `npm run import:data -- path/to/data.json` | Import startups/founders/sources (see below) |
 
 ## Configuration
@@ -52,7 +53,31 @@ retained. SMTP credentials are never exposed to clients.
 npm run import:data -- path/to/data.json
 ```
 
-Input shape:
+Both the flat shape below and the nested Instinct shape are accepted. In the
+nested shape each startup carries its founders, explicit `null` optionals are
+normalised at the import boundary, and array-valued `experience`/`education`
+are preserved (joined into the existing text columns). The source data file
+itself is never modified.
+
+Nested shape (Instinct dataset):
+
+```json
+{
+  "startups": [
+    { "name": "Acme", "domain": "acme.example", "industry": "Fintech", "stage": "seed",
+      "sources": [{ "url": "https://…" }],
+      "founders": [
+        { "name": "Priya Nair", "email": null, "linkedin_url": null,
+          "email_status": "unknown",
+          "experience": ["…", "…"], "education": ["…"],
+          "skills": ["TypeScript"],
+          "sources": [{ "url": "https://…" }] }
+      ] }
+  ]
+}
+```
+
+Flat input shape:
 
 ```json
 {
@@ -76,14 +101,30 @@ Behaviour:
 
 - Every record is Zod-validated and applied in its own transaction; bad records are
   reported and skipped without corrupting the rest of the import (partial failures).
-- Upserts use stable keys: normalized startup **domain** (else slug/name) and normalized
-  founder **LinkedIn URL** (else email/name+startup). Re-importing the same file is a
-  no-op (`skipped`); changing a field counts as `updated`.
-- Fields omitted in a later import never overwrite stored values; sources are upserted
-  by URL and linked via `startup_sources` / `founder_sources`. Standalone links can be
-  supplied as top-level `startup_sources` / `founder_sources` arrays.
-- The CLI prints `inserted/updated/skipped/failed` per section and exits non-zero if any
-  record failed (successful records remain committed).
+- Nested founders are associated with their parent startup **by domain** during
+  normalization. Upserts use stable keys: normalized startup **domain** (else
+  slug/name) and normalized founder **LinkedIn URL** (else email, else
+  name+startup — this keeps imports idempotent when LinkedIn/email are null).
+  Re-importing the same file is a no-op (`skipped`); changing a field counts
+  as `updated`.
+- Explicit `null` optional fields (email, LinkedIn, strings, lists) are stored
+  as `NULL`/absent and never overwrite existing values. `null` emails stay
+  `null` with `email_status: unknown` — the importer never infers or upgrades
+  an email address, and a missing email cannot carry an
+  inferred/verified status.
+- Array-valued `experience`/`education` are preserved by joining entries into
+  the existing text columns (object entries as `key: value` pairs), so no
+  information is lost and the matching engine can still tokenize founder text.
+  Sources may be objects or bare URL strings (`sources`, `source_urls`,
+  `source_url`); they are upserted by URL and linked via `startup_sources` /
+  `founder_sources`. Standalone links can be supplied as top-level
+  `startup_sources` / `founder_sources` arrays.
+- The import report (CLI output and the `importData` result) contains
+  `inserted/updated/skipped/failed` for startups, founders and sources, plus
+  `unresolved_startup_references` (founders whose startup could not be
+  resolved) and `missing_founder_sources` (imported founders with no linked
+  founder-level source). The CLI exits non-zero if any record failed
+  (successful records remain committed).
 - Founder `email_status` is one of `unknown`, `publicly_published`, `pattern_inferred`,
   `verified`, `invalid`. An inferred address is never treated as verified.
 
