@@ -138,6 +138,35 @@ describe('matching engine', () => {
     expect(result.score_breakdown.dimensions.technical_skill_overlap.matched).toContain('typescript');
   });
 
+  it('categorises free-text research stages like "Series D (Aug 2021, per Wikipedia)" as late-stage', () => {
+    const junior: CandidateProfile = {
+      ...baseCandidate,
+      current_role: 'Junior Developer',
+      experience_summary: 'Junior developer with 1 year of experience.',
+      professional_summary: '',
+      employment_history: [],
+    };
+    const result = computeMatch(junior, baseFounder, {
+      ...baseStartup,
+      stage: 'Series D (Aug 2021, per Wikipedia)',
+    });
+    // Late-stage × junior = 45 (growth-stage would be 55).
+    expect(result.score_breakdown.dimensions.experience_stage_fit.score).toBe(45);
+  });
+
+  it('matches preferred stage "series-a" against free-text "Series A (2020)"', () => {
+    const candidate: CandidateProfile = {
+      ...baseCandidate,
+      preferred_company_stages: ['series-a'],
+      preferred_locations: [],
+    };
+    const result = computeMatch(candidate, baseFounder, {
+      ...baseStartup,
+      stage: 'Series A (2020, per Wikipedia)',
+    });
+    expect(result.score_breakdown.dimensions.location_preferences.matched).toContain('stage preference');
+  });
+
   it('respects configurable weights', () => {
     const a = computeMatch(baseCandidate, baseFounder, baseStartup);
     const b = computeMatch(baseCandidate, baseFounder, baseStartup, {
