@@ -51,8 +51,7 @@ export function registerDiscoverRoutes(app: FastifyInstance, ctx: RouteContext):
       startup: getStartupById(ctx.db, founder.primary_startup_id),
     }));
     const { data: pageData, meta } = paginate(data, page, limit, all.length);
-    void pageData;
-    return reply.send(success(data, meta));
+    return reply.send(success(pageData, meta));
   });
 
   app.get('/api/discover', async (req, reply) => {

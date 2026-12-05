@@ -4,6 +4,9 @@
   "description": "Relay backend: discover Indian startup founders and evidence-grounded outreach",
   "type": "module",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc -p tsconfig.json",

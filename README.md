@@ -12,7 +12,7 @@ Full endpoint documentation: [`docs/API.md`](docs/API.md).
 npm install
 cp .env.example .env        # adjust as needed (Windows: copy .env.example .env)
 npm run db:migrate
-npm run import:data -- path/to/instinct-dataset.json   # real research dataset (see below)
+npm run import:data -- data/founders.json   # real research dataset: 35 startups, 77 founders (see below)
 npm run web:build           # build the frontend into frontend/dist
 npm run build && npm start  # backend serves API + frontend at http://localhost:3000
 ```
@@ -232,18 +232,102 @@ are labelled as such and missing data is never invented. The original resume tex
 preserved on the profile; suggestions only fill empty fields, so a profile edited by the
 user is never overwritten by a later upload. Correct fields via `PUT /api/profile`.
 
+## Dataset, demo walkthrough, and deployment
+
+### Research dataset (v1)
+
+The canonical dataset is `data/founders.json` (`version: 1`): **35 Indian startups and
+77 nested founders**. Every record carries research sources, stored per record with
+`url`, `title`, `publisher`, and `source_type` and linked via `startup_sources` /
+`founder_sources` — open any founder page to audit them. Current source mix (50 distinct
+URLs): 22 official websites, 9 investor sites, 8 Wikipedia, 5 news, 4 accelerator
+portfolios (e.g. Y Combinator), plus press/other; publishers include Wikipedia,
+Forbes India, TechCrunch, Accel, Lightspeed, Blume Ventures, Surge by Peak XV, and the
+startups' own sites.
+
+Import (idempotent — a second run skips everything):
+
+```bash
+npm run db:migrate
+npm run import:data -- data/founders.json
+# startups: inserted=35 ... founders: inserted=77 ... sources: inserted=50 ...
+# unresolved_startup_references: 0   missing_founder_sources: 0
+```
+
+Dataset traits to know when demoing: `stage` and `industry` are free text
+(e.g. “Series D (Aug 2021, per Wikipedia)”, “Developer Tools / API Platform”) and
+`technologies`/`skills` describe products and domains more than stacks — which is why
+technical-overlap scores are often low while industry overlap is common. Draft
+generation therefore accepts industry or founder-background overlap as genuine evidence
+(and still refuses with `422 INSUFFICIENT_EVIDENCE` when no overlap exists).
+
+### Contact information: limitations and methodology
+
+In dataset v1, **all 77 founders have `email: null` and `linkedin_url: null` with
+`email_status: "unknown"`**. This is deliberate: Relay never fabricates, guesses, or
+pattern-infers contact details, and the UI states “Contact details unavailable” rather
+than inventing links. The supported path to a real contact is: capture an address that
+is **publicly published** in a cited source (`publicly_published`), then verify it
+through a legitimate channel before marking `verified`. A `pattern_inferred` address
+(e.g. `name@startup.com` following a known format) is stored distinctly and is never
+treated as verified, and no LinkedIn scraping is used anywhere. Test-send remains
+restricted to the server-configured `TEST_EMAIL`; the app cannot email real founders.
+
+### Cost estimates (assumptions, not measured spend)
+
+No paid APIs are used and no expenditure has been measured; the figures below are
+planning estimates under stated assumptions:
+
+- **Per 1,000 lookups (discovery/matching queries):** lookups are local SQLite queries
+  with deterministic in-process matching, so marginal API cost is $0. Amortized hosting
+  assumption: a $5/month small VPS serving an assumed 50,000 discovery requests/month
+  ⇒ **≈ $0.10 per 1,000 lookups**. Formula: `monthly_instance_cost / monthly_requests × 1,000`.
+- **Per 1,000 verified contacts:** currently **undefined** — 0 of 77 founders have a
+  verified contact, so no measured cost exists. For planning only: assume 10 minutes of
+  researcher time per verified contact at an assumed $15/hour ⇒ **≈ $2.50 per verified
+  contact (≈ $2,500 per 1,000)**, dominated by human verification time, not software.
+
+### Demo walkthrough
+
+1. `npm run db:migrate` → `npm run import:data -- data/founders.json` → `npm run web:build` → `npm run build && npm start`, open http://localhost:3000.
+2. **Profile:** upload a PDF resume, review the grouped extraction (fix anything flagged, resolve conflicts), save.
+3. **Discover:** browse ranked founders; check a score’s coverage and reasons, open a founder, and inspect sources.
+4. **Drafts:** generate a draft from the founder page, edit it, approve it. Test-send only reaches `TEST_EMAIL` (503 if SMTP is unconfigured — the draft is retained).
+5. **Outreach:** create a record, advance Contacted → Replied, schedule a meeting (auto-advances to Meeting set), then complete it.
+6. **Meetings / Overview:** verify the meeting and dashboard counts update.
+
+### Deployment readiness
+
+- **Runtime:** Node ≥ 20 (see `engines`), single service; the backend serves the built
+  frontend from `frontend/dist` when present. No Redis/Kafka/vector DB.
+- **Persistence:** SQLite file at `DATABASE_PATH` (WAL mode). Point it at a persistent
+  disk/volume; back up that one file. Migrations are safe to re-run (`npm run db:migrate`
+  applies only pending migrations).
+- **Configuration:** all secrets via environment (`.env`, git-ignored) — see
+  `.env.example`. Never commit `.env` or the database file (both git-ignored).
+- **Health:** `GET /health` returns `{status, timestamp}` for platform health checks.
+- **Platform notes:** any Node host works (VM, container, PaaS). Build steps are
+  `npm install`, `npm --prefix frontend install`, `npm run db:migrate`,
+  `npm run import:data -- data/founders.json`, `npm run web:build`, `npm run build`,
+  then start with `npm start`. Ensure the process manager restarts the service and the
+  data directory survives deploys.
+
 ## Testing
 
 ```bash
 npm run test
 ```
 
-Covers profile CRUD, resume parsing + upload, import (idempotency, field preservation,
-partial failure), matching (calculation, missing-data handling, determinism, weights),
-evidence-grounded generation + insufficient-evidence, draft persistence/transitions,
-outreach transitions + duplicate prevention, meetings, test-email recipient restriction
-and unconfigured-SMTP behaviour, and dashboard aggregation. All tests use temporary
-SQLite databases and the mailer is faked — no real email is ever sent.
+Covers profile CRUD (incl. structured resume fields), semantic resume parsing + upload
+(summary/employment/projects/education separation, conflicts, provenance), flat and
+nested import (idempotency, field preservation, null/array normalization, partial
+failure, unresolved references), matching (calculation, missing-data handling,
+determinism, weights, free-text stage parsing), founders-list pagination, discovery,
+evidence-grounded generation (technical and industry-only overlap) +
+insufficient-evidence, draft persistence/transitions, outreach transitions + duplicate
+prevention, meetings, test-email recipient restriction and unconfigured-SMTP behaviour,
+and dashboard aggregation. All tests use temporary SQLite databases and the mailer is
+faked — no real email is ever sent.
 
 ## Notes
 

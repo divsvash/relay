@@ -67,8 +67,34 @@ export class TemplateEmailGenerator implements EmailGenerator {
     const candidateTech = normalizeTerms([...candidate.skills, ...candidate.technologies]);
     const targetTech = normalizeTerms([...(startup?.technologies ?? []), ...founder.skills]);
     const techOverlap = intersect(candidateTech, targetTech).slice(0, 3);
-    if (techOverlap.length === 0) {
-      gaps.push('No overlapping technical skill/technology between the candidate and the founder/startup was found.');
+
+    // Genuine shared ground can also come from industry preference or from
+    // candidate terms appearing in the founder's own background text. Real
+    // research datasets often describe products ("API tooling") rather than
+    // stacks, so a technical-term overlap is not the only honest basis for
+    // a draft — but at least one evidenced overlap is always required.
+    const industryOverlap =
+      startup?.industry &&
+      normalizeTerms(candidate.preferred_industries).some((p) => {
+        const ind = (startup.industry as string).trim().toLowerCase();
+        return p === ind || p.includes(ind) || ind.includes(p);
+      });
+    const founderText = `${founder.bio ?? ''} ${founder.experience ?? ''}`.toLowerCase();
+    const founderTextOverlap = candidateTech
+      .filter((term) => founderText.includes(term) || term.split(/\s+/).some((token) => token.length >= 4 && founderText.includes(token)))
+      .slice(0, 3);
+    const overlapKind: 'technical' | 'industry' | 'founder-background' | null =
+      techOverlap.length > 0
+        ? 'technical'
+        : industryOverlap
+          ? 'industry'
+          : founderTextOverlap.length > 0
+            ? 'founder-background'
+            : null;
+    if (overlapKind === null) {
+      gaps.push(
+        'No genuine overlap was found: no shared technical terms, no industry-preference match, and no candidate terms in the founder background.',
+      );
     }
 
     // A specific, sourced fact about the founder or startup.
@@ -109,14 +135,6 @@ export class TemplateEmailGenerator implements EmailGenerator {
       gaps.push('Candidate current role, professional summary and employment history are all empty.');
     }
 
-    // Genuine shared ground beyond raw tech terms: industry or interests.
-    const industryOverlap =
-      startup?.industry &&
-      normalizeTerms(candidate.preferred_industries).some((p) => {
-        const ind = (startup.industry as string).trim().toLowerCase();
-        return p === ind || p.includes(ind) || ind.includes(p);
-      });
-
     if (gaps.length > 0) {
       return { ok: false, reason: 'insufficient_evidence', gaps, match };
     }
@@ -134,6 +152,11 @@ export class TemplateEmailGenerator implements EmailGenerator {
     if (industryOverlap && startup?.industry) {
       evidence.push({ kind: 'startup', id: startup.id, field: 'industry', value: startup.industry });
     }
+    if (overlapKind === 'founder-background') {
+      for (const term of founderTextOverlap) {
+        evidence.push({ kind: 'founder', id: founder.id, field: 'bio/experience', value: term });
+      }
+    }
     for (const s of founderSources) {
       evidence.push({ kind: 'source', id: s.id, field: 'founder_sources', value: s.title ?? s.url, url: s.url });
     }
@@ -148,15 +171,23 @@ export class TemplateEmailGenerator implements EmailGenerator {
         : '';
 
     const displayOverlap = techOverlap.map(displayTerm).join(', ');
-    const subject = `Introduction — ${displayOverlap} experience relevant to ${startupName}`;
+    const subject =
+      overlapKind === 'technical'
+        ? `Introduction — ${displayOverlap} experience relevant to ${startupName}`
+        : `Introduction — ${role || 'software engineering'} experience relevant to ${startupName}`;
 
     const experienceSentence = experience
       ? truncate(firstSentence(experience), 220)
       : `I currently work as ${role}, building production software.`;
 
-    const overlapSentence = industryOverlap && startup?.industry
-      ? `The overlap I noticed is ${displayOverlap} experience alongside an interest in ${startup.industry}, which matches ${startupName}'s focus.`
-      : `I noticed the overlap between my experience and ${startupName}'s stack, particularly around ${displayOverlap}.`;
+    const overlapSentence =
+      overlapKind === 'technical' && industryOverlap && startup?.industry
+        ? `The overlap I noticed is ${displayOverlap} experience alongside an interest in ${startup.industry}, which matches ${startupName}'s focus.`
+        : overlapKind === 'technical'
+          ? `I noticed the overlap between my experience and ${startupName}'s stack, particularly around ${displayOverlap}.`
+          : overlapKind === 'industry' && startup?.industry
+            ? `The overlap I noticed is my background as ${role || 'a software engineer'} alongside a preference for ${startup.industry}, which matches ${startupName}'s focus.`
+            : `I noticed terms from my background — ${founderTextOverlap.map(displayTerm).join(', ')} — in your background, which is part of what drew me to ${startupName}.`;
 
     const body = [
       `Hi ${founderFirstName},`,

@@ -96,15 +96,13 @@ export function detectCandidateLevel(candidate: CandidateProfile): CandidateLeve
 
 function stageCategory(stage: string | null | undefined): 'early' | 'growth' | 'late' | null {
   if (!stage) return null;
-  const s = stage.trim().toLowerCase();
-  if (['idea', 'pre-seed', 'preseed', 'seed'].some((k) => s.includes(k))) return 'early';
-  if (['series-a', 'series a', 'series-b', 'series b', 'series-c', 'series c', 'growth'].some((k) => s.includes(k))) {
-    return 'growth';
-  }
-  if (['series-d', 'series e', 'series-e', 'series-f', 'series f', 'late', 'public', 'ipo'].some((k) => s.includes(k))) {
-    return 'late';
-  }
-  if (s.includes('series-') || s.includes('series ')) return 'growth';
+  // Research datasets use free-text stages ("Series D (Aug 2021, per Wikipedia)"),
+  // so normalize punctuation/casing before pattern checks.
+  const s = stage.trim().toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+  if (/\bseries ([def])\b/.test(s) || s.includes('late') || s.includes('public') || s.includes('ipo')) return 'late';
+  if (/\bpre ?seed\b/.test(s) || s.includes('idea') || /\bseed\b/.test(s)) return 'early';
+  if (/\bseries ([abc])\b/.test(s) || s.includes('growth')) return 'growth';
+  if (/\bseries\b/.test(s)) return 'growth';
   return null;
 }
 
@@ -342,8 +340,13 @@ export function computeMatch(
   }
   const prefStages = normalizeTerms(candidate.preferred_company_stages);
   if (prefStages.length > 0 && startup?.stage) {
-    const stageNorm = startup.stage.trim().toLowerCase();
-    const hit = prefStages.some((p) => p === stageNorm || p.includes(stageNorm) || stageNorm.includes(p));
+    // Compare punctuation-insensitively: "series-a" should match "Series A (2020)".
+    const squish = (v: string): string => v.toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const stageNorm = squish(startup.stage);
+    const hit = prefStages.some((p) => {
+      const pref = squish(p);
+      return pref === stageNorm || pref.includes(stageNorm) || stageNorm.includes(pref);
+    });
     subScores.push(hit ? 100 : 0);
     if (hit) subMatched.push('stage preference');
     subEvidence.push(
