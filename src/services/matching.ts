@@ -73,7 +73,12 @@ function unavailable(name: DimensionName, weight: number, summary: string): Dime
 type CandidateLevel = 'senior' | 'mid' | 'junior';
 
 export function detectCandidateLevel(candidate: CandidateProfile): CandidateLevel | null {
-  const text = `${candidate.current_role} ${candidate.experience_summary}`.toLowerCase();
+  // Structured profile first: summary + employment entries (old profiles
+  // without structured fields fall back to the legacy summary text).
+  const employmentText = (candidate.employment_history ?? [])
+    .map((e) => `${e.role ?? ''} ${e.organization ?? ''} ${e.dates ?? ''} ${e.description ?? ''}`)
+    .join(' ');
+  const text = `${candidate.current_role} ${candidate.professional_summary ?? ''} ${candidate.experience_summary} ${employmentText}`.toLowerCase();
   if (!text.trim()) return null;
   const yearsMatch = text.match(/(\d{1,2})\+?\s*(?:years?|yrs?)\b/);
   const years = yearsMatch ? Number(yearsMatch[1]) : null;
@@ -134,7 +139,11 @@ export function computeMatch(
     }));
 
   // ---- Technical skill overlap (30%) --------------------------------------
-  const candidateTech = normalizeTerms([...candidate.skills, ...candidate.technologies]);
+  const candidateTech = normalizeTerms([
+    ...candidate.skills,
+    ...candidate.technologies,
+    ...(candidate.projects ?? []).flatMap((p) => p.technologies ?? []),
+  ]);
   const targetTech = normalizeTerms([
     ...(startup?.technologies ?? []),
     ...founder.skills,
@@ -245,7 +254,12 @@ export function computeMatch(
   }
 
   // ---- Founder background overlap (15%) -----------------------------------
-  const candidateSkills = normalizeTerms([...candidate.skills, ...candidate.technologies, ...candidate.interests]);
+  const candidateSkills = normalizeTerms([
+    ...candidate.skills,
+    ...candidate.technologies,
+    ...candidate.interests,
+    ...(candidate.projects ?? []).flatMap((p) => p.technologies ?? []),
+  ]);
   const founderSkills = normalizeTerms(founder.skills);
   if (candidateSkills.length === 0 || (founderSkills.length === 0 && !founder.bio && !founder.experience)) {
     dimensions.founder_background_overlap = unavailable(

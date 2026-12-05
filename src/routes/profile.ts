@@ -66,8 +66,11 @@ export function registerProfileRoutes(app: FastifyInstance, ctx: RouteContext): 
     // fill gaps: user-edited profile values are never overwritten by a
     // later upload, so the profile stays editable independently of the CV.
     const patch: ProfilePatch = { resume_text: resumeText, resume_filename: filename };
-    type ScalarField = 'name' | 'email' | 'current_role' | 'education' | 'experience_summary';
-    type ListField = 'skills' | 'technologies' | 'interests';
+    type ScalarField =
+      | 'name' | 'email' | 'current_role' | 'education' | 'experience_summary'
+      | 'location' | 'professional_summary';
+    type ListField = 'skills' | 'technologies' | 'interests' | 'certifications' | 'achievements';
+    type ObjectListField = 'employment_history' | 'projects' | 'education_details';
     const fillScalar = (field: ScalarField, value: string | null) => {
       if (!value) return;
       if (!existing || !String(existing[field] ?? '').trim()) patch[field] = value;
@@ -78,14 +81,27 @@ export function registerProfileRoutes(app: FastifyInstance, ctx: RouteContext): 
         patch[field] = value;
       }
     };
+    const fillObjectList = (field: ObjectListField, value: unknown[]) => {
+      if (value.length === 0) return;
+      if (!existing || existing[field].length === 0) {
+        (patch as Record<string, unknown>)[field] = value;
+      }
+    };
     fillScalar('name', extraction.name);
     fillScalar('email', extraction.email);
     fillScalar('current_role', extraction.current_role);
     fillScalar('education', extraction.education);
     fillScalar('experience_summary', extraction.experience_summary);
+    fillScalar('location', extraction.location);
+    fillScalar('professional_summary', extraction.professional_summary);
     fillList('skills', extraction.skills);
     fillList('technologies', extraction.technologies);
     fillList('interests', extraction.interests);
+    fillList('certifications', extraction.certifications);
+    fillList('achievements', extraction.achievements);
+    fillObjectList('employment_history', extraction.employment_history);
+    fillObjectList('projects', extraction.projects);
+    fillObjectList('education_details', extraction.education_details);
 
     const profile = upsertSingletonProfile(ctx.db, patch);
 

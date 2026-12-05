@@ -8,6 +8,13 @@
       "when": 1796485973850,
       "tag": "0000_init",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796491896958,
+      "tag": "0001_semantic-profile-fields",
+      "breakpoints": true
     }
   ]
 }

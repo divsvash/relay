@@ -13,8 +13,13 @@ npm install
 cp .env.example .env        # adjust as needed (Windows: copy .env.example .env)
 npm run db:migrate
 npm run import:data -- path/to/instinct-dataset.json   # real research dataset (see below)
-npm run dev                 # http://localhost:3000  (GET /health to verify)
+npm run web:build           # build the frontend into frontend/dist
+npm run build && npm start  # backend serves API + frontend at http://localhost:3000
 ```
+
+For frontend development with hot reload, run the backend (`npm run dev`) and
+the Vite dev server (`npm run web:dev`, http://localhost:5173) in two terminals;
+Vite proxies `/api` to the backend. See the Frontend section below.
 
 > **Demonstration database:** populate it only via `import:data` with the real
 > Instinct dataset. `npm run db:seed` imports **fictional** sample data
@@ -127,6 +132,41 @@ Behaviour:
   (successful records remain committed).
 - Founder `email_status` is one of `unknown`, `publicly_published`, `pattern_inferred`,
   `verified`, `invalid`. An inferred address is never treated as verified.
+
+## Frontend
+
+The frontend lives in `frontend/` (React + Vite + TypeScript, `react-router-dom`,
+`lucide-react` icons — no other UI dependencies). It is a thin client over the
+API above: a centralized typed client (`frontend/src/lib/api.ts`), no mock data,
+and every mutation refreshes from the server.
+
+Pages: Overview (`/`, live dashboard metrics + getting-started states),
+Profile (`/profile`, PDF resume upload with progress and an extraction-review
+step before saving), Discover (`/discover`, search/filter/sort/pagination with
+score + evidence coverage on every result), Founder detail (`/founders/:id`,
+match dimensions, source trail, explicit “Contact details unavailable” states,
+evidence-grounded draft generation with insufficient-evidence handling), Drafts
+(`/drafts`, editor with evidence panel, Generated → Edited → Approved →
+Test-sent workflow; test-send never takes a founder recipient), Outreach
+(`/outreach`, four-stage pipeline with history and notes), Meetings
+(`/meetings`, upcoming/past split, create/edit).
+
+Run it:
+
+```bash
+# Development (two terminals)
+npm run dev         # backend on :3000
+npm run web:dev     # Vite on :5173 with /api proxy to the backend
+
+# Production (single service)
+npm run web:build   # -> frontend/dist
+npm run build && npm start   # backend serves the built frontend at :3000
+```
+
+API base URL is configurable with `VITE_API_BASE_URL` (see
+`frontend/.env.example`); by default the app uses same-origin `/api` paths.
+When the database is empty (fresh migrate, before importing the dataset) every
+page renders an honest empty state — no placeholder records are shown.
 
 ## Architecture
 

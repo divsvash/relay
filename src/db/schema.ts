@@ -33,6 +33,28 @@ export interface EvidenceReference {
 
 export type ScoreBreakdown = Record<string, unknown>;
 
+/** Structured candidate entities extracted from a resume (see resumeParser). */
+export interface EmploymentRecord {
+  role: string | null;
+  organization: string | null;
+  dates: string | null;
+  description: string | null;
+}
+
+export interface ProjectRecord {
+  name: string | null;
+  description: string | null;
+  technologies: string[];
+}
+
+export interface EducationRecord {
+  institution: string | null;
+  degree: string | null;
+  specialization: string | null;
+  dates: string | null;
+  cgpa: string | null;
+}
+
 /**
  * Single-user first: there is logically one candidate profile, but the row
  * carries an id like every other entity so a future user_id column can be
@@ -60,6 +82,23 @@ export const candidateProfiles = sqliteTable('candidate_profiles', {
     .$type<string[]>()
     .notNull()
     .$defaultFn(() => []),
+  // Semantic resume fields (structured extraction). The legacy text fields
+  // above (education, experience_summary) are kept for backward
+  // compatibility: `education` mirrors a synthesized line per entry, and
+  // `experience_summary` mirrors the professional summary when present.
+  location: text('location'),
+  professional_summary: text('professional_summary').notNull().default(''),
+  employment_history: text('employment_history', { mode: 'json' })
+    .$type<EmploymentRecord[]>()
+    .notNull()
+    .$defaultFn(() => []),
+  projects: text('projects', { mode: 'json' }).$type<ProjectRecord[]>().notNull().$defaultFn(() => []),
+  education_details: text('education_details', { mode: 'json' })
+    .$type<EducationRecord[]>()
+    .notNull()
+    .$defaultFn(() => []),
+  certifications: text('certifications', { mode: 'json' }).$type<string[]>().notNull().$defaultFn(() => []),
+  achievements: text('achievements', { mode: 'json' }).$type<string[]>().notNull().$defaultFn(() => []),
   resume_text: text('resume_text').notNull().default(''),
   resume_filename: text('resume_filename'),
   created_at: text('created_at').notNull().$defaultFn(nowIso),

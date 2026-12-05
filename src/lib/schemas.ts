@@ -1,12 +1,42 @@
 import { z } from 'zod';
 import { DRAFT_STATUSES, EMAIL_STATUSES, MEETING_STATUSES, OUTREACH_STATUSES } from '../db/schema.js';
 
+const nullableText = (max: number) => z.string().max(max).nullable().optional();
+
+export const employmentRecordSchema = z.object({
+  role: nullableText(200),
+  organization: nullableText(300),
+  dates: nullableText(100),
+  description: nullableText(5000),
+});
+
+export const projectRecordSchema = z.object({
+  name: nullableText(300),
+  description: nullableText(5000),
+  technologies: z.array(z.string().trim().min(1).max(100)).max(50).optional(),
+});
+
+export const educationRecordSchema = z.object({
+  institution: nullableText(300),
+  degree: nullableText(200),
+  specialization: nullableText(200),
+  dates: nullableText(100),
+  cgpa: nullableText(50),
+});
+
 export const profileUpdateSchema = z.object({
   name: z.string().trim().min(1).max(200).optional(),
   email: z.email().or(z.literal('')).optional(),
   current_role: z.string().max(500).optional(),
   education: z.string().max(5000).optional(),
   experience_summary: z.string().max(10000).optional(),
+  location: z.string().max(200).nullable().optional(),
+  professional_summary: z.string().max(10000).optional(),
+  employment_history: z.array(employmentRecordSchema).max(100).optional(),
+  projects: z.array(projectRecordSchema).max(100).optional(),
+  education_details: z.array(educationRecordSchema).max(50).optional(),
+  certifications: z.array(z.string().trim().min(1).max(300)).max(100).optional(),
+  achievements: z.array(z.string().trim().min(1).max(500)).max(100).optional(),
   skills: z.array(z.string().trim().min(1).max(100)).max(200).optional(),
   technologies: z.array(z.string().trim().min(1).max(100)).max(200).optional(),
   interests: z.array(z.string().trim().min(1).max(100)).max(200).optional(),

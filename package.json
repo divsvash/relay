@@ -12,11 +12,14 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx src/db/migrate-cli.ts",
     "db:seed": "tsx src/cli/seed.ts",
-    "import:data": "tsx src/cli/import-data.ts"
+    "import:data": "tsx src/cli/import-data.ts",
+    "web:dev": "npm --prefix frontend run dev",
+    "web:build": "npm --prefix frontend run build"
   },
   "dependencies": {
     "@fastify/cors": "^11.4.3",
     "@fastify/multipart": "^10.1.9",
+    "@fastify/static": "^11.0.0",
     "better-sqlite3": "^13.2.0",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.4",

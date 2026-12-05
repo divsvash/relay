@@ -32,7 +32,14 @@ uploaded CV.
 
 Profile fields: `id, name, email, current_role, education, experience_summary, skills[],
 technologies[], interests[], preferred_company_stages[], preferred_industries[],
-preferred_locations[], resume_text, resume_filename, created_at, updated_at`.
+preferred_locations[], resume_text, resume_filename, created_at, updated_at`, plus the
+structured resume fields `location`, `professional_summary`, `employment_history[]`
+(`{role, organization, dates, description}`), `projects[]`
+(`{name, description, technologies[]}`), `education_details[]`
+(`{institution, degree, specialization, dates, cgpa}`), `certifications[]` and
+`achievements[]`. `PUT /api/profile` accepts all of these; the legacy text fields
+`education` / `experience_summary` remain supported (the frontend mirrors the
+professional summary into `experience_summary`).
 
 ### `GET /api/profile`
 → `200` profile. `404 PROFILE_NOT_FOUND`-style envelope (`NOT_FOUND`) if none exists yet.
@@ -44,8 +51,13 @@ Body: any subset of the editable fields (all optional; `email` must be a valid e
 
 ### `POST /api/profile/resume`
 `multipart/form-data`, file field `file` (aliases: `resume`, `cv`), PDF only, ≤ 10 MB.
-Extracts text deterministically; returns heuristic suggestions with confidence —
-heuristic fields are *not* guaranteed and missing fields are reported, never invented.
+Text extraction and semantic profile extraction are separate steps: the PDF text is
+segmented into sections (summary, experience, projects, education, skills,
+technologies, certifications, achievements, interests), structured entities are parsed
+per section, technologies are canonicalized, and certifications/achievements are kept
+out of skills. A professional summary is never placed into employment history, and
+interests are only reported when explicitly stated. Missing data is reported, never
+invented.
 
 → `201` (new profile) or `200`:
 
@@ -54,22 +66,33 @@ heuristic fields are *not* guaranteed and missing fields are reported, never inv
   "profile": { /* stored profile, incl. preserved resume_text + resume_filename */ },
   "resume_filename": "cv.pdf",
   "extraction": {
-    "name": "Aarav Sharma", "email": "…", "current_role": "…",
-    "education": "…", "experience_summary": "…",
+    "name": "Aarav Sharma", "email": "…", "location": "Bangalore", "current_role": "…",
+    "professional_summary": "…",
+    "employment_history": [{ "role": "…", "organization": "…", "dates": "…", "description": "…" }],
+    "projects": [{ "name": "…", "description": "…", "technologies": ["TypeScript"] }],
+    "education": "B.Tech in Computer Science, Example Institute, (2016-2020), CGPA: 8.7",
+    "education_details": [{ "institution": "…", "degree": "B.Tech", "specialization": "Computer Science", "dates": "2016-2020", "cgpa": "CGPA: 8.7" }],
+    "experience_summary": "…",            // legacy mirror of professional_summary
     "skills": ["System Design"], "technologies": ["TypeScript", "Node.js"],
+    "certifications": ["AWS Certified Developer"], "achievements": ["…"],
     "interests": [],
     "confidence": { "email": "high", "name": "medium", "…": "low" },
     "extraction_status": { "name": "extracted", "education": "not_found", "…": "…" },
+    "fields": { "skills": { "confidence": "high", "status": "extracted", "source_section": "skills", "evidence": "…", "requires_confirmation": false } },
+    "conflicts": [{ "field": "email", "values": ["a@x.com", "b@x.com"], "message": "…" }],
     "warnings": ["Name was heuristically detected …"]
   },
   "note": "…"
 }}
 ```
 
-Suggestions only fill fields that are currently empty on the stored profile; user-edited
-values are preserved. Errors: `400 NO_FILE` (missing/wrong content type),
-`400 EMPTY_FILE`, `400 UNSUPPORTED_FILE_TYPE` (non-PDF),
-`400 PDF_PARSE_FAILED` (corrupt/encrypted/image-only), `413 FILE_TOO_LARGE`.
+Each field in `fields` carries confidence, status, source section and evidence, plus
+whether human confirmation is required; `conflicts` lists values that need a human
+choice instead of silently picking one. Suggestions only fill fields that are
+currently empty on the stored profile; user-edited values are preserved. Errors:
+`400 NO_FILE` (missing/wrong content type), `400 EMPTY_FILE`,
+`400 UNSUPPORTED_FILE_TYPE` (non-PDF), `400 PDF_PARSE_FAILED`
+(corrupt/encrypted/image-only), `413 FILE_TOO_LARGE`.
 
 ## Discovery & founders
 

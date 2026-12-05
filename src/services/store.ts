@@ -26,6 +26,8 @@ export type ProfilePatch = Partial<
   Pick<
     CandidateProfile,
     | 'name' | 'email' | 'current_role' | 'education' | 'experience_summary'
+    | 'location' | 'professional_summary' | 'employment_history' | 'projects'
+    | 'education_details' | 'certifications' | 'achievements'
     | 'skills' | 'technologies' | 'interests' | 'preferred_company_stages'
     | 'preferred_industries' | 'preferred_locations' | 'resume_text' | 'resume_filename'
   >

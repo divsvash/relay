@@ -26,7 +26,13 @@ describe('parseResumeText', () => {
     expect(result.email).toBe('priya@example.com');
     expect(result.current_role).toContain('Senior Software Engineer');
     expect(result.education).toContain('B.Tech');
-    expect(result.experience_summary).toContain('5 years');
+    // No professional-summary section: employment is structured, and the
+    // legacy summary field stays empty rather than swallowing job history.
+    expect(result.professional_summary).toBeNull();
+    expect(result.experience_summary).toBeNull();
+    expect(result.employment_history).toHaveLength(1);
+    expect(result.employment_history[0]?.role).toBe('Senior Engineer');
+    expect(result.employment_history[0]?.description).toContain('PostgreSQL');
     expect(result.technologies).toContain('TypeScript');
     expect(result.technologies).toContain('Node.js');
     expect(result.technologies).toContain('PostgreSQL');

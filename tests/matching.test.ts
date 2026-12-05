@@ -17,6 +17,13 @@ const baseCandidate: CandidateProfile = {
   preferred_locations: ['Bangalore'],
   resume_text: '',
   resume_filename: null,
+  location: null,
+  professional_summary: '',
+  employment_history: [],
+  projects: [],
+  education_details: [],
+  certifications: [],
+  achievements: [],
   created_at: '2024-01-01T00:00:00.000Z',
   updated_at: '2024-01-01T00:00:00.000Z',
 };

@@ -91,11 +91,22 @@ export class TemplateEmailGenerator implements EmailGenerator {
       gaps.push('No sourced fact (description, industry or source) is stored for this startup.');
     }
 
-    // Candidate experience evidence.
-    const experience = candidate.experience_summary.trim();
+    // Candidate experience evidence: professional summary first, then the
+    // legacy summary, then the most recent structured employment entry.
+    const firstEmployment = (candidate.employment_history ?? [])[0];
+    const employmentText = firstEmployment
+      ? [firstEmployment.role, firstEmployment.organization ? `at ${firstEmployment.organization}` : null, firstEmployment.description]
+          .filter(Boolean)
+          .join(' — ')
+      : '';
+    const experience = (
+      candidate.professional_summary?.trim() ||
+      candidate.experience_summary.trim() ||
+      employmentText
+    ).trim();
     const role = candidate.current_role.trim();
     if (!experience && !role) {
-      gaps.push('Candidate current role and experience summary are both empty.');
+      gaps.push('Candidate current role, professional summary and employment history are all empty.');
     }
 
     // Genuine shared ground beyond raw tech terms: industry or interests.

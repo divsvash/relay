@@ -1,6 +1,10 @@
 import cors from '@fastify/cors';
+import fastifyStatic from '@fastify/static';
 import multipart from '@fastify/multipart';
 import Fastify, { type FastifyInstance } from 'fastify';
+import { existsSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { loadConfig, type AppConfig } from './config.js';
 import { createDb, runMigrations } from './db/client.js';
 import { AppError, zodErrorBody } from './lib/errors.js';
@@ -53,6 +57,26 @@ export async function buildApp(options: BuildAppOptions = {}): Promise<FastifyIn
   });
 
   app.get('/health', async () => ({ status: 'ok', timestamp: new Date().toISOString() }));
+
+  // Serve the built frontend (frontend/dist) from this same service when it
+  // exists, with an SPA fallback for non-API routes. API behaviour is
+  // unchanged: unknown /api/* paths still return the JSON 404 envelope.
+  const frontendDist = [
+    join(process.cwd(), 'frontend', 'dist'),
+    resolve(dirname(fileURLToPath(import.meta.url)), '../frontend/dist'),
+  ].find((candidate) => existsSync(join(candidate, 'index.html')));
+  if (frontendDist) {
+    await app.register(fastifyStatic, { root: frontendDist, prefix: '/', wildcard: false });
+    app.setNotFoundHandler(async (req, reply) => {
+      if (req.url.startsWith('/api/') || req.url === '/health') {
+        return reply.status(404).send({
+          success: false,
+          error: { code: 'NOT_FOUND', message: 'Route not found' },
+        });
+      }
+      return reply.sendFile('index.html');
+    });
+  }
 
   registerProfileRoutes(app, ctx);
   registerDiscoverRoutes(app, ctx);
